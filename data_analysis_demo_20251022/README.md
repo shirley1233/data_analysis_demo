@@ -1,6 +1,9 @@
 ## data analysis report demo 
 GTPlanner的案例中有一个模块是数据报告生成器，采用问答形式确定需求方意图生成代码和分析，故提交一份数据分析的demo，包括了简单的数据采集和使用prompt生成数据报告。
 
+需要在csv_demo.ipynb中填写    
+os.environ["OPENAI_API_KEY"] = "OPENAI_API_KEY"
+os.environ["OPENAI_BASE_URL"] = "OPENAI_BASE_URL"
 
 ## 数据分析示例（2025-10-22）
 
